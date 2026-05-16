@@ -1,0 +1,74 @@
+name: jessclothswitcher
+description: "FitMind — AI-powered wardrobe assistant"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Local Database
+  sqflite: ^2.4.2
+
+  # Image Handling
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  image: ^4.3.0
+
+  # UI & Design
+  google_fonts: ^6.2.1
+  gap: ^3.0.1
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+
+  # Utilities
+  shared_preferences: ^2.3.5
+  intl: ^0.20.2
+  http: ^1.3.0
+  uuid: ^4.5.1
+  palette_generator: ^0.3.3+4
+  connectivity_plus: ^6.1.3
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  collection: ^1.19.1
+
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo_flat.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1A1A2E"
+  adaptive_icon_foreground: "assets/images/logo_flat.png"
+  web:
+    generate: false
+  windows:
+    generate: false
+  macos:
+    generate: false
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/

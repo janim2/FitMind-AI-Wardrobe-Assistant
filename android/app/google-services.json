@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888859262640",
+    "project_id": "jessclothswitcher",
+    "storage_bucket": "jessclothswitcher.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888859262640:android:febc435a183c76bed40575",
+        "android_client_info": {
+          "package_name": "com.jesse.clothespicker.gh.jessclothswitcher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiD0GvYQ7IdzC834wK-x6WivRw2soARiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
